@@ -1,0 +1,433 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bpmf+Huninn&family=Gamja+Flower&display=swap');
+
+body {
+    font-family: 'Gamja Flower', cursive;
+}
+
+section {
+    scroll-margin-top: 140px;    /* Increase this if it's too far, decrease if not far enough */
+}
+
+
+/* ---- NAVBAR ---- */
+.navbar {
+    background-color:#40513B;  /* Change this to change the nav background color */
+    padding: 0.7rem 0;
+}
+
+.navbar-brand {
+    font-family: 'Bpmf Huninn', serif;
+    font-size: 1.8rem;
+    color: #F0FFDF !important;  /* brand text color */
+}
+
+.navbar-brand i {
+    font-size: 2rem;   /* icon size */
+    color: #FFAAB8;      /* icon color */
+}
+
+.navbar-nav .nav-link {
+    font-family: 'Gamja Flower', cursive;
+    font-size: 1.8rem;
+    color: #F0FFDF !important;  /* Nav link color */
+    margin-left: 1.5rem;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #FFAAB8 !important;  /* Nav link color when you hover over it */
+}
+
+/* This fixes the hamburger icon color on mobile */
+.navbar-toggler {
+    border-color: #FFAAB8;
+}
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28240,255,223,0.9%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+
+/* ---- HERO SECTION ---- */
+.hero {
+    width: 100%;
+    height: 70vh;                  
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../images/bugshero.webp');
+    background-size: cover;                 
+    background-position: center;            
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.hero-content {
+    text-align: center;
+    padding: 2rem;
+}
+
+.hero-icon {
+    font-size: 4rem;                /* Size of the bug icon */
+    color: #FFAAB8;                 /* Color of the bug icon */
+    margin-bottom: 1rem;
+    display: block;                 /* Puts the icon on its own line */
+}
+
+.hero-title {
+    font-family: 'Bpmf Huninn', serif;
+    font-size: 4rem;                /* Change this to make the title bigger or smaller */
+    color: #F0FFDF;
+    margin-bottom: 0.5rem;
+}
+
+.hero-tagline {
+    font-size: 1.5rem;
+    color: #F0FFDF;
+    margin-bottom: 2rem;
+    opacity: 0.85;                  /* Slightly fades the tagline so the title stands out more */
+}
+
+.hero-button {
+    font-family: 'Bpmf Huninn', serif;
+    padding: 1rem 2.5rem;
+    font-size: 1.1rem;
+    background-color: #FFAAB8;      /* Button background color */
+    color: #40513B;                 /* Button text color */
+    border: none;
+    border-radius: 8px;             /* Roundness of button corners — 0 = sharp, higher = rounder */
+    cursor: pointer;
+    text-decoration: none;          /* Removes underline since we're using an <a> tag */
+    display: inline-block;
+    transition: background-color 0.3s ease; /* Smooth color change on hover */
+}
+
+.hero-button:hover {
+    background-color: #FFD8DF;      /* Button color when hovering over it */
+    color: #40513B;
+}
+
+
+/* ---- FUN FACT BANNER ---- */
+.funfact-wrapper {
+    background-color: #F0FFDF;      /* This is the background color of the space around the banner */
+    padding: 2.5rem 3rem;           /* This controls how much space there is around the banner box */
+}
+
+.funfact-banner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    text-align: center;
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('../images/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 3rem;
+    border-radius: 15px;            /* Rounds the corners of the box */
+    border: 3px solid #FFD8DF;      /* Change color and thickness of the border */
+}
+
+.funfact-banner p {
+    font-family: 'Gamja Flower', cursive;
+    font-size: 1.4rem;
+    color: #FFD8DF;
+    margin: 0;
+    max-width: 700px;
+}
+
+.funfact-banner i {
+    font-size: 2rem;
+    color: #FFD8DF;
+}
+
+
+/* ---- ABOUT SECTION ---- */
+/* ---- ABOUT SECTION ---- */
+
+.about {
+    background-color: #F0FFDF;
+    padding: 2rem 2rem 5rem 2rem;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 1200px;              /* Increased from 900px to stretch wider */
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    padding: 0 3rem;                /* Adds breathing room on the left and right edges */
+}
+
+.about-text {
+    flex: 1;                        /* Text takes up as much space as it can */
+    text-align: left;
+}
+
+.about-title {
+    font-family: 'Bpmf Huninn', serif;
+    font-size: 2.5rem;
+    color: #40513B;
+    margin-bottom: 1.5rem;
+}
+
+.about p {
+    font-family: 'Gamja Flower', cursive;
+    font-size: 1.4rem;
+    color: #40513B;
+    line-height: 1.8;
+    margin-bottom: 1rem;
+}
+
+/* ---- STATS STRIP ---- */
+
+.stats-strip {
+    display: flex;
+    flex-direction: column;         /* Stacks stats vertically on the right side */
+    gap: 1.5rem;
+    border-left: 2px solid #c5dbb0; /* Subtle line separating text from stats */
+    padding-left: 3rem;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.stat i {
+    font-size: 1.8rem;
+    color: #FFAAB8;
+}
+
+.stat-number {
+    font-family: 'Bpmf Huninn', serif;
+    font-size: 2rem;
+    color: #40513B;
+}
+
+.stat-label {
+    font-family: 'Gamja Flower', cursive;
+    font-size: 1rem;
+    color: #40513B;
+    opacity: 0.8;
+}
+
+/* Stack on top of each other on small screens */
+@media (max-width: 600px) {
+    .about-content {
+        flex-direction: column;
+    }
+    .stats-strip {
+        flex-direction: row;
+        flex-wrap: wrap;
+        border-left: none;
+        border-top: 2px solid #c5dbb0;
+        padding-left: 0;
+        padding-top: 2rem;
+        justify-content: center;
+    }
+}
+
+
+/* ---- BUG DIVIDER ---- */
+.bug-divider {
+    background-color: #F0FFDF;      /* Change this to change the divider background color */
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;                    /* Space between each icon */
+}
+
+.bug-divider span {
+    font-size: 1.4rem;
+}
+
+.bug-divider i {
+    font-size: 1.2rem;
+    color: #FFAAB8;                 /* Bug icon color */
+}
+
+
+/* ---- PRODUCTS SECTION ---- */
+
+.products {
+    background-color: #F0FFDF;      /* Change this to change the section background color */
+    padding: 5rem 2rem;
+    text-align: center;
+}
+
+.products-title {
+    font-family: 'Bpmf Huninn', serif;
+    font-size: 2.5rem;
+    color: #40513B;
+    margin-bottom: 3rem;
+}
+
+/* This creates the 3-column grid layout for the cards */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);  /* 3 cards per row — change 3 to 2 for 2 per row */
+    gap: 2rem;                              /* Space between cards */
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+/* ---- INDIVIDUAL CARD ---- */
+.card {
+    background-color: #FFD8DF;
+    border-radius: 10px;                    /* Roundness of card corners */
+    overflow: hidden;                       /* Keeps the image inside the rounded corners */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1); /* Subtle shadow under each card */
+}
+
+.card img {
+    width: 100%;
+    height: 200px;                          /* Change this to make card images taller or shorter */
+    object-fit: cover;                      /* Crops image to fill the space neatly */
+}
+
+.card-info {
+    padding: 1rem;
+}
+
+.card-info h3 {
+    font-family: 'Bpmf Huninn', serif;
+    font-size: 1.2rem;
+    color: #40513B;
+    margin-bottom: 0.5rem;
+}
+
+.card-price {
+    font-family: 'Gamja Flower', cursive;
+    font-size: 1.1rem;
+    color: #40513B;
+    font-weight: bold;
+}
+
+/* Stacks cards to 1 per row on small screens */
+@media (max-width: 600px) {
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* ---- CONTACT SECTION ---- */
+.contact {
+    background-color: #F0FFDF;
+    padding: 5rem 2rem;
+    text-align: center;
+}
+
+.contact-title {
+    font-family: 'Bpmf Huninn', serif;
+    font-size: 2.5rem;
+    color: #40513B;
+    margin-bottom: 0.5rem;
+}
+
+.contact-subtitle {
+    font-size: 1.2rem;
+    color: #40513B;
+    margin-bottom: 2rem;
+    opacity: 0.8;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #F8F3E1;
+    padding: 2.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.contact-form label {
+    font-family: 'Gamja Flower', cursive;
+    font-size: 1.1rem;
+    color: #40513B;
+    display: block;
+    margin-bottom: 0.3rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    font-family: 'Gamja Flower', cursive;
+    font-size: 1rem;
+    color: #40513B;
+    border: 1.5px solid #c5dbb0;
+    border-radius: 8px;
+    padding: 0.65rem 1rem;
+    margin-bottom: 1rem;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #FFAAB8;
+    outline: none;
+}
+
+.submit-button {
+    font-family: 'Bpmf Huninn', serif;
+    font-size: 1.1rem;
+    background-color: #FFAAB8;
+    color: #40513B;
+    border: none;
+    border-radius: 8px;
+    padding: 0.8rem 2rem;
+    width: 100%;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-button:hover {
+    background-color: #FFD8DF;
+    color: #40513B;
+}
+
+
+/* ---- FOOTER ---- */
+.footer {
+    background-color: #40513B;      /* Change this to change the footer background color */
+    padding: 1.5rem 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Pushes brand left, copyright center, icons right */
+    flex-wrap: wrap;                /* Stops things from overlapping on smaller screens */
+    gap: 1rem;
+}
+
+.footer-brand {
+    font-family: 'Bpmf Huninn', serif;
+    font-size: 1.2rem;
+    color: #F0FFDF;                 /* Brand name color */
+}
+
+.footer-copy {
+    font-family: 'Gamja Flower', cursive;
+    font-size: 0.9rem;
+    color: #F0FFDF;
+    opacity: 0.75;
+}
+
+/* ---- SOCIAL ICONS ---- */
+.footer-social {
+    display: flex;
+    gap: 1.2rem;
+}
+
+.footer-social a {
+    font-size: 1.4rem;
+    color: #F0FFDF;                 /* Icon color */
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-social a:hover {
+    color: #FFAAB8;                 /* Icon color when hovering */
+}
